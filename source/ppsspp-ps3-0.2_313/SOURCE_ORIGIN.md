@@ -6,7 +6,10 @@
 
 This directory contains an unmodified, audit-focused subset exported from that
 commit. It includes `PS3/cpu-test/`, the PS3 ELF validation/build paths, and
-the RSX and JIT-probe files that consume or construct function descriptors.
+the RSX, thread, audio, diagnostics, and JIT-probe files needed to inventory
+descriptor and callback use. The top-level `CMakeLists.txt` is included to
+preserve the PS3 target source list and linker-wrap settings.
+
 It is not a complete PPSSPP checkout and is not independently buildable; the
 included scripts refer to source files and SDK components outside this subset.
 
